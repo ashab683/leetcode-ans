@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ashab683/leetcode-ans/tree/master/0268-missing-number) |
 | [0567-permutation-in-string](https://github.com/ashab683/leetcode-ans/tree/master/0567-permutation-in-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashab683/leetcode-ans/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ashab683/leetcode-ans/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ashab683/leetcode-ans/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/ashab683/leetcode-ans/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/ashab683/leetcode-ans/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/ashab683/leetcode-ans/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ashab683/leetcode-ans/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ashab683/leetcode-ans/tree/master/3875-construct-uniform-parity-array-i) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/ashab683/leetcode-ans/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/ashab683/leetcode-ans/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/ashab683/leetcode-ans/tree/master/0268-missing-number) |
 | [1009-complement-of-base-10-integer](https://github.com/ashab683/leetcode-ans/tree/master/1009-complement-of-base-10-integer) |
 ## Array
 |  |
@@ -73,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ashab683/leetcode-ans/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/ashab683/leetcode-ans/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ashab683/leetcode-ans/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/ashab683/leetcode-ans/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ashab683/leetcode-ans/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/ashab683/leetcode-ans/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashab683/leetcode-ans/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -95,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ashab683/leetcode-ans/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/ashab683/leetcode-ans/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ashab683/leetcode-ans/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/ashab683/leetcode-ans/tree/master/0268-missing-number) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashab683/leetcode-ans/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Prefix Sum
 |  |
@@ -148,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ashab683/leetcode-ans/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ashab683/leetcode-ans/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/ashab683/leetcode-ans/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/ashab683/leetcode-ans/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/ashab683/leetcode-ans/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashab683/leetcode-ans/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
